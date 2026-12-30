@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Momar.tech — محمد عمر — دروس ومقالات تقنية بالعربية](assets/momar-header.svg)](https://www.momar.tech)
+[![Momar.tech — محمد عمر — دروس ومقالات تقنية بالعربية](assets/momar-header.jpg)](https://www.momar.tech)
 
 </div>
 <div align="center">
