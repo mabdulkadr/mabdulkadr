@@ -2,18 +2,16 @@
 
 # Mohammad Abdelkader Omar
 
-**Senior System Administrator | PowerShell automation, Microsoft 365, Intune, and Active Directory**
+**Senior System Engineer | PowerShell automation, Microsoft 365, Intune, and Active Directory**
 
 I build practical tools that keep Windows estates running: reporting scripts, remediation packages, WPF admin GUIs, and reusable enterprise standards for PowerShell.
 
-[![Followers](https://img.shields.io/github/followers/mabdulkadr?style=for-the-badge&logo=github)](https://github.com/mabdulkadr?tab=followers)
-[![Repositories](https://img.shields.io/badge/Repositories-24-10B981?style=for-the-badge&logo=github)](https://github.com/mabdulkadr?tab=repositories)
-[![Stars](https://img.shields.io/github/stars/mabdulkadr?style=for-the-badge&logo=github)](https://github.com/mabdulkadr?tab=repositories)
-[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=for-the-badge&logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
-[![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-0078D4?style=for-the-badge&logo=microsoft)](https://learn.microsoft.com/en-us/microsoft-365/)
-[![Intune](https://img.shields.io/badge/Intune-0078D4?style=for-the-badge&logo=microsoft)](https://learn.microsoft.com/en-us/mem/intune/)
-[![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=for-the-badge&logo=windows)](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/)
-[![Windows Server](https://img.shields.io/badge/Windows%20Server-0F172A?style=for-the-badge&logo=windows)](https://learn.microsoft.com/en-us/windows-server/)
+[![Followers](https://img.shields.io/github/followers/mabdulkadr?style=flat-square&logo=github)](https://github.com/mabdulkadr?tab=followers)
+[![Repositories](https://img.shields.io/badge/Public%20Repositories-23-blue?style=flat-square&logo=github)](https://github.com/mabdulkadr?tab=repositories)
+[![Stars](https://img.shields.io/github/stars/mabdulkadr?style=flat-square&logo=github)](https://github.com/mabdulkadr?tab=repositories)
+[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-blue?style=flat-square&logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
+[![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-0078D4?style=flat-square&logo=microsoft)](https://learn.microsoft.com/en-us/microsoft-365/)
+[![Intune](https://img.shields.io/badge/Intune-0078D4?style=flat-square&logo=microsoft)](https://learn.microsoft.com/en-us/mem/intune/)
 
 [About](#about) • [Featured projects](#featured-projects) • [What I work on](#what-i-work-on) • [Connect](#connect)
 
@@ -23,7 +21,7 @@ I build practical tools that keep Windows estates running: reporting scripts, re
 
 ## About
 
-I am a senior system administrator who works on identity, endpoint management, and Windows infrastructure. I write PowerShell tools that turn repetitive admin work into repeatable, documented steps.
+I am a senior system engineer who works on identity, endpoint management, and Windows infrastructure. I write PowerShell tools that turn repetitive admin work into repeatable, documented steps.
 
 My focus areas:
 
@@ -37,14 +35,14 @@ My focus areas:
 
 ## Featured projects
 
-| Project | What it does |
-|---|---|
-| [Intune-Scripts](https://github.com/mabdulkadr/Intune-Scripts) | Large collection of Intune reporting, remediation, and device operation scripts |
-| [Microsoft365-Scripts](https://github.com/mabdulkadr/Microsoft365-Scripts) | Microsoft 365 and Entra ID administration tools with consistent headers and reports |
-| [Windows-Endpoint-Scripts](https://github.com/mabdulkadr/Windows-Endpoint-Scripts) | Windows maintenance, network, identity, and compliance scripts |
-| [ActiveDirectory-Scripts](https://github.com/mabdulkadr/ActiveDirectory-Scripts) | AD inventory, health checks, group reports, and cleanup tools |
-| [powershell-enterprise-admin](https://github.com/mabdulkadr/powershell-enterprise-admin) | Enterprise PowerShell standards, canonical patterns, and compliance gates |
-| [opencode-skills-hub](https://github.com/mabdulkadr/opencode-skills-hub) | Skills, agents, commands, and rules for OpenCode |
+| Project | What it does | On momar.tech |
+|---|---|---|
+| [Intune-Scripts](https://github.com/mabdulkadr/Intune-Scripts) | Large collection of Intune reporting, remediation, and device operation scripts | [Tool page](https://www.momar.tech/p/intune-scripts-tool.html) |
+| [Microsoft365-Scripts](https://github.com/mabdulkadr/Microsoft365-Scripts) | Microsoft 365 and Entra ID administration tools with consistent headers and reports | [Tool page](https://www.momar.tech/p/microsoft-365-scripts-tool.html) |
+| [Windows-Endpoint-Scripts](https://github.com/mabdulkadr/Windows-Endpoint-Scripts) | Windows maintenance, network, identity, and compliance scripts | [Tool page](https://www.momar.tech/p/windows-scripts-tool.html) |
+| [ActiveDirectory-Scripts](https://github.com/mabdulkadr/ActiveDirectory-Scripts) | AD inventory, health checks, group reports, and cleanup tools | [Tool page](https://www.momar.tech/p/active-directory-scripts-tool.html) |
+| [powershell-enterprise-admin](https://github.com/mabdulkadr/powershell-enterprise-admin) | Enterprise PowerShell standards, canonical patterns, and compliance gates | [Tool page](https://www.momar.tech/p/powershell-enterprise-admin-skill-tool.html) |
+| [opencode-skills-hub](https://github.com/mabdulkadr/opencode-skills-hub) | Skills, agents, commands, and rules for OpenCode | [Tool page](https://www.momar.tech/p/opencode-skills-hub-tool.html) |
 
 More work includes [SCCM OSD Deployment Kit](https://github.com/mabdulkadr/SCCM-OSD-Deployment-Kit), [PSWrap](https://github.com/mabdulkadr/PSWrap), and [IntuneWin Utility](https://github.com/mabdulkadr/IntuneWin-Utility).
 
